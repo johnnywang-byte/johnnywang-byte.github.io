@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
+  <title>Projects | Jiyuan (Johnny) Wang</title>
+  <meta name="description" content="Full-stack AI projects and hackathon builds by Jiyuan (Johnny) Wang, each tagged with the undergraduate competencies it demonstrates.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">JW</span>
+        <span class="brand-name">Johnny Wang</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span>Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li data-link="home"><a href="index.html">Home</a></li>
+          <li data-link="career"><a href="career.html">Career</a></li>
+          <li data-link="goals"><a href="goals.html">Goals</a></li>
+          <li data-link="work"><a href="work.html">Work Portfolio</a></li>
+          <li data-link="projects"><a href="projects.html" aria-current="page">Projects</a></li>
+          <li data-link="contact"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h1 id="content" tabindex="-1">Projects &amp; hackathons</h1>
+        <p class="lead">These are my full-stack AI projects and hackathon builds, each tagged with the undergraduate competencies it demonstrates.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <search class="filter" data-filter="projects" aria-labelledby="filter-label" hidden>
+          <p class="filter-label" id="filter-label">Filter by competency</p>
+          <ul class="filter-list"></ul>
+          <p class="filter-status" role="status"></p>
+        </search>
+
+        <div class="grid" data-filter-items>
+          <article class="artifact">
+            <div class="artifact-body">
+              <p class="kicker"><span>Full-stack project</span><span>February 2026</span></p>
+              <h2 class="artifact-title">Aura – AI-Driven E-commerce Platform with Semantic Retrieval</h2>
+              <p class="artifact-stack">Java · Spring AI · React · RAG · OpenAI API</p>
+              <ul class="points">
+                <li>Architected a full-stack platform integrating an intelligent <strong>AI Concierge</strong> powered by LLMs; gathered and translated product requirements into a hybrid retrieval architecture.</li>
+                <li>Designed a hybrid retrieval pipeline combining <strong>structured SQL queries</strong> with <strong>LLM-based reasoning</strong>, improving contextual recommendations and data-driven responses.</li>
+                <li>Developed secure backend services using <strong>Spring Boot</strong>, implementing REST APIs, JWT authentication, and optimized query performance for low-latency responses.</li>
+              </ul>
+              <div class="competencies">
+                <span class="competencies-label">Competencies</span>
+                <ul class="tag-list">
+                  <li class="tag">Design</li>
+                  <li class="tag">Use of Engineering Tools</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="artifact">
+            <div class="artifact-body">
+              <p class="kicker"><span>Team project</span><span>January 2026 – April 2026</span></p>
+              <h2 class="artifact-title">FitLogic – AI-Driven Full-Stack Fitness Platform</h2>
+              <p class="artifact-stack">Next.js · Spring Boot · Spring AI · PostgreSQL · JWT</p>
+              <ul class="points">
+                <li>Built a full-stack SaaS platform in a team of 5; coordinated cross-functional requirements across engineering and product roles.</li>
+                <li>Integrated <strong>Spring AI</strong> with SiliconFlow (DeepSeek-V3) to generate structured JSON outputs from user profiles; implemented safety filtering and a <strong>fallback plan</strong> for system reliability under AI failures, demonstrating direct experience in error handling and troubleshooting for automated solutions.</li>
+                <li>Deployed the frontend on <strong>Vercel</strong> and backend on <strong>AWS EC2</strong> with automated <strong>CI/CD</strong> via GitHub Actions; containerized services using Docker Compose with PostgreSQL.</li>
+              </ul>
+              <div class="competencies">
+                <span class="competencies-label">Competencies</span>
+                <ul class="tag-list">
+                  <li class="tag">Individual and Teamwork</li>
+                  <li class="tag">Use of Engineering Tools</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="artifact">
+            <div class="artifact-body">
+              <p class="kicker"><span>Hackathon</span><span>AdventureX 2026 · July 2026</span></p>
+              <h2 class="artifact-title">First Prize, RedNote (Xiaohongshu) Track</h2>
+              <p class="artifact-stack">SwiftUI · LLM agent backend</p>
+              <p class="artifact-text">Won 1st place in the RedNote track among 158 competing projects, building an AI-powered iOS application end-to-end (SwiftUI frontend, LLM agent backend) within the 5-day sprint.</p>
+              <div class="competencies">
+                <span class="competencies-label">Competencies</span>
+                <ul class="tag-list">
+                  <li class="tag">Design</li>
+                  <li class="tag">Life-Long Learning</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="artifact">
+            <img class="artifact-media portrait" src="assets/img/adventurex-lingguang-award.jpg" alt="On stage at AdventureX 2026, holding the LingGuang track award plaque and a LingGuang sign." width="1018" height="1400" loading="lazy">
+            <div class="artifact-body">
+              <p class="kicker"><span>Hackathon</span><span>AdventureX 2026 · July 2026</span></p>
+              <h2 class="artifact-title">First Prize, Ant Group LingGuang Track</h2>
+              <p class="artifact-stack">Tool calling · Multi-step orchestration</p>
+              <p class="artifact-text">Won 1st place in the Ant Group LingGuang track, shipping an agentic application on the LingGuang platform with tool-calling and multi-step task orchestration.</p>
+              <div class="competencies">
+                <span class="competencies-label">Competencies</span>
+                <ul class="tag-list">
+                  <li class="tag">Use of Engineering Tools</li>
+                  <li class="tag">Design</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Jiyuan (Johnny) Wang · <a href="mailto:johnnywangjiyuan@gmail.com">johnnywangjiyuan@gmail.com</a> · Last updated <time datetime="2026-11">November 2026</time></p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/johnny-wang-652820337/">LinkedIn</a></li>
+        <li><a href="https://github.com/johnnywang-byte">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
