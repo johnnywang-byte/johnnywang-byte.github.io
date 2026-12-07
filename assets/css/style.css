@@ -1232,6 +1232,30 @@
     background: var(--c-surface);
   }
 
+  /* 反思卡里的 h3 之间（例如中期反思里的两段）留出一点距离 */
+  .reflection > .prose + h3 {
+    margin-block-start: 0.5rem;
+  }
+
+  /* 参考文献：默认收起，点 References 展开 */
+  .refs {
+    color: var(--c-text-2);
+    font-size: 0.9375rem;
+
+    & summary {
+      cursor: pointer;
+      color: var(--c-text);
+      font-weight: 600;
+    }
+
+    & ul {
+      display: grid;
+      gap: 0.375rem;
+      margin-block-start: 0.75rem;
+      padding-inline-start: 1.15rem;
+    }
+  }
+
   /* ── Work Portfolio：岗位信息 ── */
   .role {
     display: grid;
